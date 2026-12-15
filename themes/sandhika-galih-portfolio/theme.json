@@ -1,0 +1,204 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "palette": [
+        {
+          "slug": "navy-deep",
+          "name": "Navy Deep",
+          "color": "#0a1930"
+        },
+        {
+          "slug": "blueprint-blue",
+          "name": "Blueprint Blue",
+          "color": "#12294d"
+        },
+        {
+          "slug": "blueprint-blue-2",
+          "name": "Blueprint Blue Light",
+          "color": "#17335e"
+        },
+        {
+          "slug": "cyan-line",
+          "name": "Cyan Line",
+          "color": "#38bdf8"
+        },
+        {
+          "slug": "cyan-soft",
+          "name": "Cyan Soft",
+          "color": "#5eead4"
+        },
+        {
+          "slug": "white-text",
+          "name": "White Text",
+          "color": "#f1f5f9"
+        },
+        {
+          "slug": "muted-text",
+          "name": "Muted Text",
+          "color": "#9db3d1"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "heading",
+          "name": "Space Grotesk",
+          "fontFamily": "\"Space Grotesk\", sans-serif"
+        },
+        {
+          "slug": "mono",
+          "name": "JetBrains Mono",
+          "fontFamily": "\"JetBrains Mono\", monospace"
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "small",
+          "name": "Small",
+          "size": "0.875rem"
+        },
+        {
+          "slug": "medium",
+          "name": "Medium",
+          "size": "1rem"
+        },
+        {
+          "slug": "large",
+          "name": "Large",
+          "size": "1.25rem"
+        },
+        {
+          "slug": "x-large",
+          "name": "X-Large",
+          "size": "1.75rem"
+        },
+        {
+          "slug": "xx-large",
+          "name": "XX-Large",
+          "size": "2.25rem"
+        },
+        {
+          "slug": "huge",
+          "name": "Huge",
+          "size": "clamp(2.5rem, 4vw, 3.5rem)"
+        }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "em", "rem", "%", "vw", "vh"],
+      "spacingSizes": [
+        {
+          "slug": "10",
+          "name": "1",
+          "size": "0.5rem"
+        },
+        {
+          "slug": "20",
+          "name": "2",
+          "size": "1rem"
+        },
+        {
+          "slug": "30",
+          "name": "3",
+          "size": "1.75rem"
+        },
+        {
+          "slug": "40",
+          "name": "4",
+          "size": "2.5rem"
+        },
+        {
+          "slug": "50",
+          "name": "5",
+          "size": "4rem"
+        },
+        {
+          "slug": "60",
+          "name": "6",
+          "size": "6rem"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#0a1930",
+      "text": "#f1f5f9"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--mono)",
+      "fontSize": "var(--wp--preset--font-size--medium)",
+      "lineHeight": "1.65"
+    },
+    "spacing": {
+      "blockGap": "1.75rem"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--heading)",
+          "fontWeight": "700",
+          "lineHeight": "1.15",
+          "letterSpacing": "-0.01em"
+        },
+        "color": {
+          "text": "#f1f5f9"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "#5eead4"
+        },
+        ":hover": {
+          "color": {
+            "text": "#38bdf8"
+          }
+        }
+      },
+      "button": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--mono)",
+          "fontSize": "0.88rem",
+          "fontWeight": "500",
+          "letterSpacing": "0.02em"
+        },
+        "color": {
+          "text": "#0a1930",
+          "background": "#38bdf8"
+        },
+        "border": {
+          "radius": "0px"
+        },
+        ":hover": {
+          "color": {
+            "text": "#0a1930",
+            "background": "#63d4fb"
+          }
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

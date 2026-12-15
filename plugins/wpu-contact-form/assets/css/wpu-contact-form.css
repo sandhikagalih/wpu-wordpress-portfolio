@@ -1,0 +1,124 @@
+.wpu-contact-form.schematic-card {
+	max-width: none;
+	margin-top: var(--wp--preset--spacing--40, 2.5rem);
+}
+
+.wpu-cf-field {
+	margin-bottom: 1.5em;
+}
+
+.wpu-cf-field label {
+	display: block;
+	font-family: "JetBrains Mono", monospace;
+	font-size: 0.74rem;
+	font-weight: 500;
+	color: #5eead4;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	margin-bottom: 0.6em;
+}
+
+.wpu-cf-field label span[aria-hidden="true"] {
+	color: #38bdf8;
+}
+
+.wpu-cf-field input[type="text"],
+.wpu-cf-field input[type="email"],
+.wpu-cf-field textarea {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 0.75em 0.9em;
+	border: 1px solid rgba(94, 234, 212, 0.25);
+	border-radius: 0;
+	background: rgba(10, 25, 48, 0.55);
+	color: #f1f5f9;
+	font-family: "JetBrains Mono", monospace;
+	font-size: 0.9rem;
+	transition: border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.wpu-cf-field input[type="text"]::placeholder,
+.wpu-cf-field input[type="email"]::placeholder,
+.wpu-cf-field textarea::placeholder {
+	color: #9db3d1;
+	opacity: 0.7;
+}
+
+.wpu-cf-field input[type="text"]:focus,
+.wpu-cf-field input[type="email"]:focus,
+.wpu-cf-field textarea:focus {
+	outline: none;
+	border-color: #38bdf8;
+	background: rgba(10, 25, 48, 0.85);
+	box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.4), 0 0 16px rgba(56, 189, 248, 0.15);
+}
+
+.wpu-cf-field textarea {
+	resize: vertical;
+	min-height: 8em;
+}
+
+.wpu-cf-honeypot {
+	position: absolute;
+	left: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.wpu-cf-submit {
+	margin-bottom: 0;
+	margin-top: 2em;
+}
+
+.wpu-cf-submit button {
+	padding: 0.85em 1.75em;
+	border: 1px solid #38bdf8;
+	border-radius: 0;
+	background: #38bdf8;
+	color: #0a1930;
+	cursor: pointer;
+	font-family: "JetBrains Mono", monospace;
+	font-size: 0.88rem;
+	font-weight: 500;
+	letter-spacing: 0.02em;
+	transition: transform 0.2s ease, box-shadow 0.3s ease, background 0.25s ease;
+}
+
+.wpu-cf-submit button:hover:not(:disabled) {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 24px rgba(56, 189, 248, 0.3);
+	background: #63d4fb;
+}
+
+.wpu-cf-submit button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+	transform: none;
+	box-shadow: none;
+}
+
+.wpu-cf-response {
+	margin-top: 1.25em;
+	font-family: "JetBrains Mono", monospace;
+	font-size: 0.85rem;
+	letter-spacing: 0.02em;
+}
+
+.wpu-cf-response.wpu-cf-success {
+	color: #5eead4;
+}
+
+.wpu-cf-response.wpu-cf-success::before {
+	content: "// ";
+	color: #38bdf8;
+}
+
+.wpu-cf-response.wpu-cf-error {
+	color: #fca5a5;
+}
+
+.wpu-cf-response.wpu-cf-error::before {
+	content: "// ";
+	color: #fca5a5;
+}

@@ -1,0 +1,65 @@
+/* Shared frontend/editor integration with the portfolio's schematic card. */
+.wp-block-wpu-project-card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: var(--wp--preset--color--white-text);
+}
+.wp-block-wpu-project-card > * {
+    margin: 0;
+}
+.wp-block-wpu-project-card > * + * {
+    margin-block-start: var(--wp--preset--spacing--30, 1.75rem);
+}
+article.wp-block-wpu-project-card > h3,
+article.wp-block-wpu-project-card > textarea[aria-label="Judul project"] {
+    font-family: var(--wp--preset--font-family--heading);
+    /* Match the existing Home cards, independent of global large preset overrides. */
+    font-size: 1.25rem;
+    margin-block-start: var(--wp--preset--spacing--30, 1.75rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--wp--preset--color--white-text);
+}
+.wp-block-wpu-project-card > textarea {
+    background: transparent;
+    color: var(--wp--preset--color--muted-text);
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    padding: 0;
+    border: 0;
+    resize: none;
+}
+.wp-block-wpu-project-card .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--wp--preset--spacing--30, 1.75rem);
+    padding-block-start: var(--wp--preset--spacing--10, .5rem);
+}
+.wp-block-wpu-project-card .wp-element-button:focus-visible,
+.wp-block-wpu-project-card > textarea:focus-visible {
+    outline: 2px solid var(--wp--preset--color--cyan-soft);
+    outline-offset: 4px;
+}
+.wp-block-wpu-project-card .wpu-project-card-editor-help {
+    font-size: var(--wp--preset--font-size--small, .875rem);
+    color: var(--wp--preset--color--muted-text);
+}
+.editor-styles-wrapper .wp-block-wpu-project-card:hover {
+    transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+    .wp-block-wpu-project-card,
+    .wp-block-wpu-project-card .wp-element-button {
+        transition: none !important;
+        animation: none !important;
+    }
+    .wp-block-wpu-project-card:hover,
+    .wp-block-wpu-project-card .wp-element-button:hover {
+        transform: none;
+    }
+}
